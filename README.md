@@ -2,13 +2,21 @@
   <img src="assets/logo.png" alt="Logo PaleeVoiceBot" width="180">
 </p>
 
-<h1 align="center">🎀 PaleeVoiceBot 💕</h1>
+<h1 align="center">PaleeVoiceBot</h1>
 
 <p align="center">
   <a href="https://github.com/rsvmusabb/PaleeVoiceBot/actions/workflows/ci.yml"><img src="https://github.com/rsvmusabb/PaleeVoiceBot/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/rsvmusabb/PaleeVoiceBot/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/rsvmusabb/PaleeVoiceBot" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/rsvmusabb/PaleeVoiceBot" alt="Lisensi MIT"></a>
+  <img src="https://img.shields.io/badge/rust-2021-orange" alt="Rust 2021">
+  <img src="https://img.shields.io/github/v/release/rsvmusabb/PaleeVoiceBot" alt="Release">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+  <img src="https://img.shields.io/github/last-commit/rsvmusabb/PaleeVoiceBot" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/rsvmusabb/PaleeVoiceBot" alt="Repo size">
+  <img src="https://img.shields.io/github/license/rsvmusabb/PaleeVoiceBot" alt="Lisensi MIT">
 </p>
+
+<p align="center"><i>Voice keeper 24/7 · Timer sesi tanpa reset · Leaderboard bergambar · Sertifikat rekor · Role achievement · Mahkota Raja Santai</i></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=rust,github,md" alt="Tech"></p>
 
 <p align="center"><b>Penjaga voice channel Santai 24/7 di server Hantam Tugas, ditulis full Rust.</b><br>Bot ini nongkrong terus di voice, menghitung waktu nongkrong tiap member, dan merayakan rekor sesi dengan sertifikat bergambar.</p>
 
@@ -123,4 +131,4 @@ Serenity buat gateway dan API Discord, Songbird buat voice, Tokio buat async run
 
 MIT. Lihat file LICENSE.
 
-<p align="center">Dibuat dengan 💕 buat server Hantam Tugas.</p>
+<p align="center">Dibuat untuk server Hantam Tugas.</p>
