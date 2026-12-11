@@ -242,7 +242,7 @@ impl BotData {
                 }
             }
             let text = format!(
-                "🎉 **Milestone Santai: {} nonstop!**\nSesi udah jalan {} tanpa putus, Palee jagain terus 💕",
+                "🎉 **Milestone Santai: {} nonstop!**\nSesi udah jalan {} tanpa putus, Palee jagain terus",
                 fmt_dur(ms),
                 fmt_dur(elapsed)
             );
@@ -396,7 +396,7 @@ impl BotData {
         );
         if self.config.milestone_channel_id != 0 {
             let text = format!(
-                "🎉 {} dapet achievement **{}**!\n{}. Rolenya udah nempel di profil kamu 💕",
+                "🎉 {} dapet achievement **{}**!\n{}. Rolenya udah nempel di profil kamu",
                 member.mention(),
                 ach.name,
                 ach.desc
@@ -455,7 +455,7 @@ impl BotData {
         );
         if self.config.milestone_channel_id != 0 {
             let text = format!(
-                "👑 **{} jadi {}!**\nPaling lama nongkrong di Santai, mahkota bisa direbut siapa aja 💕",
+                "👑 **{} jadi {}!**\nPaling lama nongkrong di Santai, mahkota bisa direbut siapa aja",
                 new_member.mention(),
                 CROWN.name
             );
@@ -714,7 +714,7 @@ impl EventHandler for Handler {
                 };
                 let start_dt = crate::fmt::wib_datetime(start);
                 let text = format!(
-                    "🎀 **Santai udah jalan {}!**\nDimulai {} WIB. Palee jagain terus, anti reset 💕",
+                    "**Santai udah jalan {}!**\nDimulai {} WIB. Palee jagain terus, anti reset",
                     fmt_dur(elapsed),
                     start_dt.format("%d %b %Y %H:%M")
                 );
@@ -736,7 +736,7 @@ impl EventHandler for Handler {
                         .create_followup(
                             &ctx.http,
                             CreateInteractionResponseFollowup::new()
-                                .content("Belum ada yang nongkrong di Santai, ayo mulai! 🎀"),
+                                .content("Belum ada yang nongkrong di Santai, ayo mulai!"),
                         )
                         .await;
                     return;
@@ -784,7 +784,7 @@ impl EventHandler for Handler {
                     total_time(&state, &active, cmd.user.id.get(), now_epoch())
                 };
                 let text = format!(
-                    "💕 Kamu udah nongkrong **{}** di Santai, {}!",
+                    "Kamu udah nongkrong **{}** di Santai, {}!",
                     fmt_dur(total),
                     cmd.user.mention()
                 );
@@ -832,7 +832,7 @@ impl EventHandler for Handler {
                     ));
                 }
                 if earned.is_empty() && next_achievement(total).is_none() {
-                    lines.push("Belum ada achievement, nongkrong dulu di Santai! 🎀".to_string());
+                    lines.push("Belum ada achievement, nongkrong dulu di Santai!".to_string());
                 }
                 let resp = CreateInteractionResponse::Message(
                     CreateInteractionResponseMessage::new().content(lines.join("\n")),
