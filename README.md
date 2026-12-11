@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Logo PaleeVoiceBot" width="180">
+  <img src="assets/logo.png?v=2" alt="Logo PaleeVoiceBot" width="180">
 </p>
 
 <h1 align="center">PaleeVoiceBot</h1>
