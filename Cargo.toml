@@ -1,0 +1,30 @@
+[package]
+name = "palee_voice_bot"
+version = "1.0.0"
+edition = "2021"
+description = "Bot Discord penjaga voice channel Santai 24/7 di server Hantam Tugas, ditulis full Rust: timer sesi, leaderboard bergambar, achievement role, dan sertifikat rekor otomatis."
+license = "MIT"
+repository = "https://github.com/rsvmusabb/PaleeVoiceBot"
+
+[[bin]]
+name = "palee_voice_bot"
+path = "src/main.rs"
+
+[dependencies]
+serenity = "0.12"
+# Songbird dengan driver audio penuh: join voice butuh driver (tanpa driver,
+# method join tidak ada). Bot tidak memutar suara, tapi koneksi voice UDP
+# tetap butuh driver supaya sesi voice lengkap dan stabil.
+songbird = { version = "0.4" }
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = "0.21"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+image = { version = "0.25", default-features = false, features = ["png", "webp"] }
+ab_glyph = "0.2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[profile.release]
+opt-level = 2

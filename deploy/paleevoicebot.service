@@ -1,0 +1,16 @@
+[Unit]
+Description=PaleeVoiceBot, penjaga voice Santai 24/7
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=agentuser
+WorkingDirectory=/home/agentuser/palee-voice-bot
+ExecStart=/home/agentuser/palee-voice-bot/palee_voice_bot
+Restart=always
+RestartSec=5
+Environment=RUST_LOG=info
+
+[Install]
+WantedBy=multi-user.target

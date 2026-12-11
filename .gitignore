@@ -1,0 +1,14 @@
+.env
+state.json
+state.json.bak
+state.json.tmp
+/target
+certificates/
+leaderboards/
+models/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+tests/fixtures/
+tests/output/
