@@ -396,7 +396,7 @@ impl BotData {
         );
         if self.config.milestone_channel_id != 0 {
             let text = format!(
-                "🎉 {} dapet achievement **{}**!\n{}. Role-nya udah nempel di profil kamu 💕",
+                "🎉 {} dapet achievement **{}**!\n{}. Rolenya udah nempel di profil kamu 💕",
                 member.mention(),
                 ach.name,
                 ach.desc
