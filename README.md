@@ -127,6 +127,12 @@ Role bot di server harus di atas role achievement supaya bot bisa memasang dan m
 
 Serenity buat gateway dan API Discord, Songbird buat voice, Tokio buat async runtime, Serde buat state JSON, dan crate image plus ab_glyph buat render gambar leaderboard dan sertifikat.
 
+## 🔒 Keamanan
+
+Token Discord dan `state.json` tidak boleh di-commit atau dibagikan; keduanya sudah diblokir oleh `.gitignore`, dan `.env.example` adalah satu-satunya file env yang aman masuk repo. Kalau token pernah terlihat pihak lain, segera reset token di Discord Developer Portal lalu restart bot dengan token baru.
+
+Menemukan celah keamanan? Laporkan secara privat, jangan lewat issue publik. Jalur dan ruang lingkupnya ada di [SECURITY.md](SECURITY.md).
+
 ## 📄 Lisensi
 
 MIT. Lihat file LICENSE.

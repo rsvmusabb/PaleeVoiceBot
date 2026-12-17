@@ -1,14 +1,33 @@
+# Rahasia dan konfigurasi lokal
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# State runtime (data sesi member, jangan di-commit)
 state.json
-state.json.bak
-state.json.tmp
-/target
+state.json.*
 certificates/
 leaderboards/
+
+# Build dan dependensi
+/target
 models/
 venv/
 __pycache__/
 *.pyc
+
+# Log
+*.log
+
+# Editor dan sistem operasi
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Hasil tes lokal
 tests/fixtures/
 tests/output/
